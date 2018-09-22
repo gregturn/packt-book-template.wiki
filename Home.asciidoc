@@ -3,7 +3,7 @@
 Got a contract with Packt Publishing? Wish you could write your book using Asciidoctor instead of using MS Word or OpenOffice? Follow the following steps!
 
 . Clone https://github.com/gregturn/asciidoctor-packt into a folder (e.g. `~/src/asciidoctor-packt`)
-. Pick another folder to host the code for your book (e.g. ~/books/my-tech-book-code`)
+. Pick another folder to host the code for your book (e.g. `~/books/my-tech-book-code`)
 . Clone this project into another folder (e.g. `~/books/my-tech-book`)
 . Edit `doc` and `Guardfil` and tailor it to your needs.
 . Start putting your own content into ch1, then ch2, etc.
